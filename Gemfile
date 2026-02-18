@@ -27,7 +27,7 @@ gem "devise", "~> 4.9"
 gem "tailwindcss-rails", "~> 3.0"
 
 # AI & External APIs
-gem "ruby-openai", "~> 7.0"
+gem "ruby-openai", "~> 8.3"
 gem "twilio-ruby", "~> 7.0"
 gem "stripe", "~> 12.0"
 
