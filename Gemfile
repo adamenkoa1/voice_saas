@@ -29,7 +29,7 @@ gem "tailwindcss-rails", "~> 3.0"
 # AI & External APIs
 gem "ruby-openai", "~> 7.0"
 gem "twilio-ruby", "~> 7.0"
-gem "stripe", "~> 12.0"
+gem "stripe", "~> 18.3"
 
 # PDF Generation
 gem "prawn", "~> 2.5"
