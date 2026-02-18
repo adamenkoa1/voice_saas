@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bin/dev)",
+      "Bash(bin/rails *)",
+      "Bash(bin/rubocop *)",
+      "Bash(bin/brakeman *)",
+      "Bash(bundle *)",
+      "Bash(kamal *)",
+      "Bash(git *)",
+      "Bash(docker *)",
+      "Bash(npm *)",
+      "Bash(yarn *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(mkdir *)",
+      "Bash(touch *)"
+    ],
+    "deny": []
+  }
+}
