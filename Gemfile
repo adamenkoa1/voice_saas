@@ -24,7 +24,7 @@ gem "bcrypt", "~> 3.1.7"
 gem "devise", "~> 4.9"
 
 # Frontend
-gem "tailwindcss-rails", "~> 3.0"
+gem "tailwindcss-rails", "~> 4.4"
 
 # AI & External APIs
 gem "ruby-openai", "~> 7.0"
