@@ -326,7 +326,7 @@ GEM
     regexp_parser (2.11.3)
     reline (0.6.3)
       io-console (~> 0.5)
-    resend (0.27.0)
+    resend (1.0.0)
       httparty (>= 0.21.0)
     responders (3.2.0)
       actionpack (>= 7.0)
@@ -491,7 +491,7 @@ DEPENDENCIES
   pundit (~> 2.4)
   rack-attack (~> 6.7)
   rails (~> 8.1.2)
-  resend (~> 0.8)
+  resend (~> 1.0)
   rubocop-rails-omakase
   ruby-openai (~> 7.0)
   selenium-webdriver
