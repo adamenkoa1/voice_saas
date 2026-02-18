@@ -48,7 +48,7 @@ gem "pagy", "~> 9.0"
 gem "rack-attack", "~> 6.7"
 
 # Monitoring
-gem "sentry-ruby", "~> 5.0"
+gem "sentry-ruby", "~> 6.3"
 gem "sentry-rails", "~> 5.0"
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
