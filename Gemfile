@@ -42,7 +42,7 @@ gem "resend", "~> 0.8"
 gem "pundit", "~> 2.4"
 
 # Pagination
-gem "pagy", "~> 9.0"
+gem "pagy", "~> 43.3"
 
 # Rate Limiting (in-memory for MVP)
 gem "rack-attack", "~> 6.7"
